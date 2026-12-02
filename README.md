@@ -10,6 +10,7 @@ Senior Technical Program Manager and founder of 512AI. I build AI voice and chat
 
 ## What is here
 
+- [claude-skills](https://github.com/avilaricardoe/claude-skills): my delivery methods as installable Agent Skills for Claude
 - [ai-release-readiness-framework](https://github.com/avilaricardoe/ai-release-readiness-framework): the five-gate rollout method I use (sandbox, staging, shadow, pilot, scale)
 - [eval-gated-ci](https://github.com/avilaricardoe/eval-gated-ci): a GitHub Action that blocks merge when your AI eval score regresses
 - [ai-incident-taxonomy](https://github.com/avilaricardoe/ai-incident-taxonomy): named failure modes for production AI agents, with runbooks
