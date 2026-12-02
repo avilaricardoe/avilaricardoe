@@ -16,11 +16,8 @@ Fractional AI Delivery Lead and Senior TPM in Austin, TX. I build production AI 
 - [model-swap-checklist](https://github.com/avilaricardoe/model-swap-checklist): the runbook for swapping the model behind a production feature
 - [tpm-ai-templates](https://github.com/avilaricardoe/tpm-ai-templates): PRD, eval criteria, go/no-go gate, and release-note templates for AI work
 - [agent-state-handoff](https://github.com/avilaricardoe/agent-state-handoff): a file-based state protocol for scheduled, unattended agents
-
-## Landing here soon
-
-- agent-guardrails-example: a default-deny guard and a checker for unattended agents
-- notes-to-audio: Markdown chapters to audio files with a local neural voice
+- [agent-guardrails-example](https://github.com/avilaricardoe/agent-guardrails-example): a default-deny guard and a pre-delivery checker for unattended agents
+- [notes-to-audio](https://github.com/avilaricardoe/notes-to-audio): Markdown chapters to audio files with a local neural voice
 
 ## Find me
 
