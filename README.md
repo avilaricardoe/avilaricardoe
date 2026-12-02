@@ -1,6 +1,6 @@
 # Ricardo Avila
 
-Fractional AI Delivery Lead and Senior TPM in Austin, TX. I build production AI voice and chat agents, and the release gates and compliance that let real businesses run them.
+Senior Technical Program Manager and founder of 512AI. I build AI voice and chat agents, and the release gates and guardrails that let teams ship them.
 
 ## What I work on
 
